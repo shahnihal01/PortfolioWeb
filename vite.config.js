@@ -17,7 +17,7 @@ export default defineConfig({
       manifest: {
         name: 'Nihal Shah',
         short_name: 'Nihal Shah',
-        start_url:'https://nihal-shah.vercel.app/',
+        start_url: '/',
         description: 'Nihals Portfolio',
         theme_color: '#ffffff',
         icons: [
